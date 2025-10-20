@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Software</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <style>
+        .accordion-button.bg-custom-1 {
+            background-color: #6d230d; 
+            color: white;
+        }
+        .accordion-button.bg-custom-2 {
+            background-color: #0f6f80; 
+            color: white;
+        }
+    </style>
+</head>
+
+<body class="container">
+    <header>
+        <br>
+        <br>
+        <p style="text-align: right;">
+            Universidad de San Carlos de Guatemala -USAC-
+            <br>
+            Escuela de Formación de Profesores de Enseñanza Media - EFPEM
+            <br>
+            P.E.M en Computación e Informática
+        </p>
+        <hr>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Proyecto de software</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="pagina2.html">Aplicaciones web</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pagina3.html">Framework</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="creditos.html">Creditos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tutoriales.html">Tutoriales</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <h3 style="text-align: center;">Proyecto de software</h3>
+    <p style="text-align: center;">
+        Curso: Proyectos de Programación
+        <br>
+    </p>
+    <main>
+        <div class="accordion" id="accordionSoftware">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button bg-custom-1" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTipos" aria-expanded="true" aria-controls="collapseTipos">
+                        <b> Tipos de Proyectos de Software: </b>
+                    </button>
+                </h2>
+                <div id="collapseTipos" class="accordion-collapse collapse" data-bs-parent="#accordionSoftware">
+                    <div class="accordion-body">
+                        <p class="lead">El software se clasifica según dónde se ejecuta y el propósito que tiene. Cada tipo requiere habilidades y herramientas distintas.</p>
+                        
+                        <div class="row row-cols-1 row-cols-md-2 g-3">
+                            <div class="col">
+                                <div class="card border-primary h-100">
+                                    <div class="card-header bg-primary text-white"> <b>Aplicaciones Web</b> </div>
+                                    <div class="card-body">
+                                        <p class="card-text">Software accesible a través de un navegador (Chrome, Firefox, etc.). No requiere instalación en el dispositivo del usuario.</p>
+                                        <small class="text-muted">Ej.: Tiendas en línea, plataformas de streaming, redes sociales.</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card border-success h-100">
+                                    <div class="card-header bg-success text-white"> <b>Aplicaciones Móviles </b> </div>
+                                    <div class="card-body">
+                                        <p class="card-text">Diseñadas específicamente para sistemas operativos móviles (iOS/Android), aprovechando funciones nativas (cámara, GPS).</p>
+                                        <small class="text-muted"> Ej.: WhatsApp, Uber, juegos móviles.</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card border-warning h-100">
+                                    <div class="card-header bg-warning text-dark"> <b>Aplicaciones para Escritorio </b> </div>
+                                    <div class="card-body">
+                                        <p class="card-text">Programas que se instalan y ejecutan directamente en un sistema operativo de PC (Windows, macOS, Linux).</p>
+                                        <small class="text-muted">Ej.: Microsoft Word, Photoshop, reproductores multimedia.</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card border-danger h-100">
+                                    <div class="card-header bg-danger text-white"> <b> Otros Tipos </b></div>
+                                    <div class="card-body">
+                                        <p class="card-text">
+                                            <b>Sistemas Embebidos:</b>
+                                            Software en hardware dedicado (routers, vehículos).
+                                            <br>
+                                            <b>Desarrollo de Videojuegos:</b>
+                                             Creación de entornos interactivos y reglas lúdicas.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed bg-custom-2" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#collapseCicloVida" aria-expanded="false"
+                        aria-controls="collapseCicloVida">
+                        <b>Ciclo de Vida del Software: El Proceso de Creación</b>
+                    </button>
+                </h2>
+                <div id="collapseCicloVida" class="accordion-collapse collapse" data-bs-parent="#accordionSoftware">
+                    <div class="accordion-body">
+                        <p class="lead">El Ciclo de Vida del Software (SDLC) es un marco estructurado que garantiza la calidad desde la concepción hasta el desuso del sistema.</p>
+                        
+                        <div class="row row-cols-1 row-cols-md-3 g-3">
+                            <div class="col">
+                                <div class="card text-center bg-light h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-primary"> <b> 1. Planificación y Análisis</b></h5>
+                                        <p class="card-text">Se define el alcance del proyecto y se recogen los requisitos funcionales y no funcionales del cliente (el "qué").</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card text-center bg-light h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-success"> <b>2. Diseño e Implementación </b></h5>
+                                        <p class="card-text">
+                                            Se crea la **arquitectura** (el "cómo"). Luego, el diseño se convierte en código funcional por los programadores.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card text-center bg-light h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-danger"> <b>3. Pruebas y Mantenimiento </b></h5>
+                                        <p class="card-text">Se verifica que el sistema no tenga errores (bugs) y cumpla requisitos. Finalmente, se entrega y se le da soporte continuo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer style="text-align: center;">
+        <br>
+        <hr>
+        "Id y enseñad a todos"
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
